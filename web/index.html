@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d1b"><title>OpenGD Web — Neon Run</title></head>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d1b"><title>OpenGD Web — Rhythm Runner</title></head>
 <body><main class="shell">
-<header class="top"><div class="brand"><span class="mark">◆</span><div><strong>OpenGD Web</strong><small>NEON RUN · BROWSER EDITION</small></div></div><div class="status"><i></i> PLAYABLE PROTOTYPE</div></header>
-<section class="intro"><div><p class="eyebrow">A COMMUNITY WEB EXPERIMENT</p><h1>Run the rhythm.</h1><p class="sub">Choose a game mode and master the movement.</p></div><div class="best">BEST SCORE <strong id="best">0</strong></div></section>
+<header class="top"><div class="brand"><span class="mark">◆</span><div><strong>OpenGD Web</strong><small>RHYTHM RUN · BROWSER EDITION</small></div></div><div class="status"><i></i> PLAYABLE PROTOTYPE</div></header>
+<section class="intro"><div><p class="eyebrow">A COMMUNITY WEB EXPERIMENT</p><h1>Run the rhythm.</h1><p class="sub">Choose a level and master every portal.</p></div><div class="best">BEST SCORE <strong id="best">0</strong></div></section>
 <section class="game-card">
-<div class="mode-switch"><button id="cubeMode" class="selected" type="button">CUBE</button><button id="shipMode" type="button">SHIP</button></div>
-<div class="hud"><span>SCORE <b id="score">0</b></span><span id="state">READY</span><span>SPEED <b id="speed">1.0×</b></span></div>
+<div class="level-picker"><button id="previousLevel" type="button" aria-label="Previous level">‹</button><div class="level-info"><strong id="levelName">Stereo Madness</strong><span id="levelDifficulty">Easy</span></div><button id="nextLevel" type="button" aria-label="Next level">›</button></div>
+<div class="hud"><span>PROGRESS <b id="score">0</b></span><span id="state">READY</span><span>SPEED <b id="speed">1.0×</b></span></div>
 <canvas id="game" width="960" height="360" aria-label="OpenGD browser game"></canvas>
-<div class="overlay" id="overlay"><div class="panel"><div class="cube">◆</div><h2 id="message">Ready?</h2><p id="hint">Press Space, ↑, W or tap to jump.</p><button id="start">START RUN</button></div></div>
-<div class="controls"><span>SPACE / ↑ / W — JUMP / THRUST</span><span>R — RESTART</span><span>HOLD TO FLY UP</span></div></section><footer>Original browser prototype · Custom vector ship · No game sprite files bundled</footer></main><script type="module" src="/src/main.js"></script></body></html>
+<div class="overlay" id="overlay"><div class="panel"><div class="cube">◆</div><h2 id="message">Stereo Madness</h2><p id="hint">Press START, then pass through the portals to change form.</p><button id="start">PLAY LEVEL</button></div></div>
+<div class="controls"><span>SPACE / ↑ / W — JUMP OR FLY</span><span>HOLD TO FLY UP</span><span>R — RESTART</span></div></section>
+<footer>Original fan-made browser levels · Green portal: Cube · Pink portal: Ship · No original game assets or music</footer></main><script type="module" src="/src/main.js"></script></body></html>

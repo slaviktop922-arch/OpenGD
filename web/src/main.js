@@ -46,7 +46,8 @@ function makeCourse(index) {
   const hazards = [];
   let x = 520;
   while (x < LEVEL_LENGTH - 220) {
-    const inShip = portalList.filter(p => p.x < x).length % 2 === (shipStart ? 1 : 0);
+    const portalCount = portalList.filter(p => p.x < x).length;
+    const inShip = Boolean(shipStart) !== (portalCount % 2 === 1);
     const gap = 250 + random() * (index < 4 ? 130 : 85);
     const h = 34 + random() * Math.min(48, 18 + index * 1.5);
     if (inShip) {
